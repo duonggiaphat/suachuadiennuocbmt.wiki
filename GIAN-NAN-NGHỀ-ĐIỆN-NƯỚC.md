@@ -2,7 +2,7 @@ Người ta vẫn thường gọi cái [nghề điện nước](https://sites.go
 1. VẤT VẢ LẮM CÁC BÁC Ạ
 Các bác cứ bảo sửa điện nước thì vất vả cái nỗi gì, hỏng đâu sửa đấy thôi, người ta chỉ chỗ nào thi sửa chỗ đấy, nói thế sao các bác không sửa cha nó đi kêu bọn e làm gì.
 Để e nói cho các bác nghe, ví như điện hỏng, nhìn thì đơn giản đấy, những cái dây trần hay cháy bóng, đứt dây thì e không nói làm gì, chẳng may nhà các bác đi điện âm tường mà lại còn trên trần bê tông nữa cơ, lúc đấy thì phải nói là vất vả lắm. Nào là do vị trí đứt, nào là đục tường, khoan tường, rồi thì còn đi dây, đến cuối kiếm luôn thợ nề chát lại chỗ vừa đục.
-
+![thợ sửa điện bmt](https://sites.google.com/site/lapdatsuachuadiennuoctainha/_/rsrc/1510928570500/gian-nan-nghe-dien-nuoc/th%E1%BB%A3%20s%E1%BB%ADa%20%C4%91i%E1%BB%87n%20n%C6%B0%E1%BB%9Bc%20bmt.jpg)
 Thợ sửa điện nước còn phải am hiểu cả việc thi công để theo tiến độ của công trình những lúc làm mới, căn thời gian những lúc thợ hồ đổ sàn mình còn tranh thủ đi dây, lắm lúc gặp mấy anh kỹ sư giám sát khó tính thì cũng đau đầu lắm, phải làm đúng tiến độ, đúng kỹ thuật, đụng cái gì cũng phải báo cáo.
 Ngoài ra bọn e còn phải nghiên cứu tìm tòi thê những cách mới, những nguyên nhân dẫn đến điện nước hư hỏng, tìm thêm những nguyên lý mới khi đi dây, tìm cách tối ưu, tiết kiệm công và vật liệu. dần dần mới nâng cao tay nghề được.
 2.ÁP LỰC CÔNG VIỆC
